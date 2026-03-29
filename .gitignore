@@ -1,0 +1,17 @@
+# Large assets — not tracked in git
+frames/
+videos/
+images/
+Galleon Photos/
+scrapped_animations/
+Animation_One.mp4
+Animation_Two.mp4
+Saira.zip
+CORSAIR_Brand_Book_LITEv15c.pdf
+
+# Netlify
+.netlify/
+
+# Misc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CORSAIR GALLEON 100 SD — A New Era of Input</title>
+  <meta name="description" content="The CORSAIR GALLEON 100 SD Stream Deck-Integrated Mechanical Keyboard. MLX Pulse switches, 8,000 Hz polling, integrated Stream Deck. A New Era of Input.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,50..125,100..900;1,50..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loader (hidden — frames load in background) -->
+  <div id="loader" style="display:none">
+    <div id="loader-bar"></div>
+    <div id="loader-percent"></div>
+  </div>
+
+  <!-- Fixed Header -->
+  <header class="site-header">
+    <nav>
+      <a href="#" class="nav-logo">CORSAIR</a>
+      <div class="nav-links">
+        <a href="https://www.corsair.com/us/en/p/keyboards/ch-912a31i-na/galleon-100-sd-stream-deck-integrated-mechanical-keyboard-ch-912a31i-na" target="_blank" class="nav-cta">Buy Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero (standalone 100vh) -->
+  <section class="hero-standalone">
+    <span class="section-label">CORSAIR GAMING</span>
+    <h1 class="hero-heading">
+      <span class="word">GALLEON</span>
+      <span class="word accent">100 SD</span>
+    </h1>
+    <p class="hero-tagline">A New Era of Input.</p>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Canvas (fixed, full viewport) -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- Dark Overlay -->
+  <div id="dark-overlay"></div>
+
+  <!-- Scroll Container -->
+  <div id="scroll-container">
+
+    <!-- Section 1: Sound Dampening (Assembly animation) -->
+    <section class="scroll-section section-content"
+             data-enter="4" data-leave="18" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">001 / Engineering</span>
+        <h2 class="section-heading">Sound<br>Dampening</h2>
+        <p class="section-body">Six layers of sound-dampening foam paired with gasket-mounted construction absorb unwanted noise and vibration. An aluminum top case with beveled edges delivers a premium, solid feel with every keystroke.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: MLX Pulse Switches (Assembly animation) -->
+    <section class="scroll-section section-content"
+             data-enter="20" data-leave="30" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">002 / Switches</span>
+        <h2 class="section-heading">MLX Pulse<br>Switches</h2>
+        <p class="section-body">Pre-lubed linear switches with 45g actuation force and a 2.0mm actuation point. Hot-swappable PCB supports both 3-pin and 5-pin switches for full customization without soldering.</p>
+      </div>
+    </section>
+
+    <!-- Section 3: Stats (Assembly animation, dark overlay) -->
+    <section class="scroll-section section-stats"
+             data-enter="34" data-leave="48" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="8000" data-decimals="0">0</span>
+          <span class="stat-suffix">Hz</span>
+          <span class="stat-label">Hyperpolling Rate</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="6" data-decimals="0">0</span>
+          <span class="stat-suffix">Layers</span>
+          <span class="stat-label">Sound Dampening</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="12" data-decimals="0">0</span>
+          <span class="stat-suffix">LCD Keys</span>
+          <span class="stat-label">Stream Deck Integration</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="8" data-decimals="0">0</span>
+          <span class="stat-suffix">MB</span>
+          <span class="stat-label">Onboard Memory</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Competitive-Grade Speed (LCD Zoom animation) -->
+    <section class="scroll-section section-content"
+             data-enter="50" data-leave="62" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">003 / Performance</span>
+        <h2 class="section-heading">Competitive-Grade<br>Speed</h2>
+        <p class="section-body">8,000 Hz hyperpolling eliminates input lag and ensures every action registers instantly. FlashTap SOCD support enables the fastest, cleanest keypresses possible for competitive play.</p>
+      </div>
+    </section>
+
+    <!-- Section 5: Built-In Stream Deck (LCD Zoom animation) -->
+    <section class="scroll-section section-content"
+             data-enter="64" data-leave="86" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">004 / Stream Deck</span>
+        <h2 class="section-heading">Built-In<br>Stream Deck</h2>
+        <p class="section-body">12 LCD keys in a 3&times;4 grid with a 5-inch color display and 2 programmable rotary knobs. Each key adapts in real-time to the active application — powered by Elgato Stream Deck software.</p>
+      </div>
+    </section>
+
+    <!-- Section 6: CTA -->
+    <section class="scroll-section section-cta"
+             data-enter="88" data-leave="100" data-animation="fade-up" data-persist="true">
+
+      <div class="cta-inner">
+        <span class="section-label">CORSAIR GALLEON 100 SD</span>
+        <h2 class="section-heading">A New Era<br>of Input.</h2>
+        <p class="section-body cta-price">$349.99</p>
+        <a href="https://www.corsair.com/us/en/p/keyboards/ch-912a31i-na/galleon-100-sd-stream-deck-integrated-mechanical-keyboard-ch-912a31i-na" target="_blank" class="cta-button">Buy Now</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ===== BELOW-FOLD CONTENT (normal scroll flow) ===== -->
+  <div class="below-fold">
+
+    <!-- Streamline Your Play -->
+    <section class="bf-section bf-gameplay">
+      <div class="bf-container">
+        <span class="section-label">Streamline Your Play</span>
+        <h2 class="bf-heading">One Keyboard.<br>Every Genre.</h2>
+        <p class="bf-subtext">Custom Stream Deck profiles adapt to every game. One-touch access to in-game commands, macros, and system controls — all without leaving the action.</p>
+
+        <div class="gameplay-grid">
+          <div class="gameplay-card">
+            <video autoplay loop muted playsinline>
+              <source src="videos/cyberpunk2077_video.webm" type="video/webm">
+            </video>
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">Action RPG</span>
+              <span class="gameplay-title">Quick-slot gear, consumables, and abilities to LCD keys for instant access mid-combat.</span>
+            </div>
+          </div>
+
+          <div class="gameplay-card">
+            <video autoplay loop muted playsinline>
+              <source src="videos/helldivers_video.webm" type="video/webm">
+            </video>
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">Shooters</span>
+              <span class="gameplay-title">Map stratagems, callouts, and loadout swaps to dedicated keys — execute without fumbling.</span>
+            </div>
+          </div>
+
+          <div class="gameplay-card">
+            <video autoplay loop muted playsinline>
+              <source src="videos/mmorpg_wow_video.webm" type="video/webm">
+            </video>
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">MMORPG</span>
+              <span class="gameplay-title">Bind rotation sequences, raid markers, and voice comms to a visual dashboard you can read at a glance.</span>
+            </div>
+          </div>
+
+          <div class="gameplay-card">
+            <video autoplay loop muted playsinline>
+              <source src="videos/starcitizen_video.webm" type="video/webm">
+            </video>
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">Simulation</span>
+              <span class="gameplay-title">Manage ship systems, power routing, and comms channels across LCD keys and rotary dials.</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="bf-disclaimer">*Profiles shown for demonstration purposes. Custom actions can be programmed in the Stream Deck App.</p>
+      </div>
+    </section>
+
+    <!-- Go Beyond the Game -->
+    <section class="bf-section bf-beyond">
+      <div class="bf-container">
+        <span class="section-label">Go Beyond the Game</span>
+        <h2 class="bf-heading">Total Control.<br>Zero Alt-Tab.</h2>
+        <p class="bf-subtext">Keep everything within reach for effortless multi-tasking and real-time awareness. Control audio, apps, and system vitals all from your keyboard — without ever pausing your game.</p>
+
+        <div class="gameplay-grid">
+          <div class="gameplay-card">
+            <img src="images/media.avif" alt="Media controls on Galleon 100 SD" loading="lazy">
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">Media</span>
+              <span class="gameplay-title">Playback, volume, and track controls mapped to LCD keys. Skip, pause, and mix audio without leaving your game.</span>
+            </div>
+          </div>
+
+          <div class="gameplay-card">
+            <img src="images/voice-comm.webp" alt="Voice comms on Galleon 100 SD" loading="lazy">
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">Voice Comms</span>
+              <span class="gameplay-title">Mute, deafen, and switch channels across Discord, TeamSpeak, or any comms app with a single tap.</span>
+            </div>
+          </div>
+
+          <div class="gameplay-card">
+            <img src="images/system-stats.webp" alt="System stats on Galleon 100 SD" loading="lazy">
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">System Stats</span>
+              <span class="gameplay-title">Monitor CPU, GPU, and memory usage in real-time on the 5-inch display. Spot thermal issues before they cost you frames.</span>
+            </div>
+          </div>
+
+          <div class="gameplay-card">
+            <img src="images/streaming.webp" alt="Streaming controls on Galleon 100 SD" loading="lazy">
+            <div class="gameplay-card-info">
+              <span class="gameplay-genre">Streaming</span>
+              <span class="gameplay-title">Go live, swap scenes, toggle alerts, and manage chat — all from dedicated keys while you stay in the action.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="bf-section bf-final-cta">
+      <div class="bf-final-cta-bg"></div>
+      <div class="bf-container bf-cta-center">
+        <span class="section-label">CORSAIR GALLEON 100 SD</span>
+        <h2 class="bf-heading bf-heading-large">Command<br>Everything.</h2>
+        <p class="bf-price">$349.99</p>
+        <a href="https://www.corsair.com/us/en/p/keyboards/ch-912a31i-na/galleon-100-sd-stream-deck-integrated-mechanical-keyboard-ch-912a31i-na" target="_blank" class="cta-button">Buy Now</a>
+        <span style="position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);font-size:0.6rem;letter-spacing:0.1em;color:#666;opacity:0.4">&copy; 2026 Aidan Nguyen</span>
+      </div>
+    </section>
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
